@@ -1,4 +1,4 @@
-# Hi, I'm Matt Tride 👋
+[![Matt Tride — Cybersecurity student](./lookout.png)](https://matttride.github.io/)
 
 Cybersecurity undergraduate focused on **Python security engineering**, **blue-team detection**, and **application security**.
 
@@ -39,3 +39,4 @@ Cybersecurity undergraduate focused on **Python security engineering**, **blue-t
 ---
 
 > Security research and testing are performed only on systems I own or am explicitly authorized to assess.
+
