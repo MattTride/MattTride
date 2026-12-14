@@ -1,42 +1,23 @@
 [![Matt Tride — Cybersecurity student](./lookout.png)](https://matttride.github.io/)
 
-Cybersecurity undergraduate focused on **Python security engineering**, **blue-team detection**, and **application security**.
+I’m Matt Tride, a cybersecurity undergraduate. I build Python tools for monitoring hosts and investigating incidents from system and web server logs. I’m currently studying application and container security.
 
-网络空间安全专业学生，正在通过可运行、可测试、可复现的项目积累安全工程实践经验。目前寻找网络安全相关实习机会。
+我是 Matt，网络空间安全专业学生。我用 Python 开发主机监测和日志分析工具，最近在学习应用安全和容器安全。
 
-- 🔭 Building host intrusion detection and log-triage tools
-- 🌱 Learning web security, container security, network automation, and secure software development
-- 🎯 Interested in security engineering, application security, and SOC / blue-team roles
-- 📍 China
+## Selected projects
 
-## Featured Projects
-
-| Project | What it does | Highlights |
+| Project | Purpose | Implementation |
 | --- | --- | --- |
-| [**PyHIDS**](https://github.com/MattTride/PyHIDS) | Lightweight host-based intrusion detection system | File-integrity monitoring, SSH brute-force detection, privilege-abuse detection, SQLite event storage, web dashboard, Docker, 89 tests |
-| [**BlueWarden**](https://github.com/MattTride/BlueWarden) | Blue-team log triage toolkit | Parses SSH and web-server logs, detects attack patterns, maps findings to MITRE ATT&CK, exports JSON reports, 36 tests |
-| [**Crawl Studio**](https://github.com/MattTride/WebCrawler) | Cross-platform desktop web analysis application | Python/Tkinter, structured JSON/Markdown/HTML/CSV exports, offline tests, CI, macOS and Windows release builds |
+| [**PyHIDS**](https://github.com/MattTride/PyHIDS) | Detect file changes and unusual authentication events as they happen. | Records events in SQLite and displays alerts on a live web dashboard. |
+| [**BlueWarden**](https://github.com/MattTride/BlueWarden) | Investigate past activity in SSH, Nginx and Apache logs. | Maps findings to MITRE ATT&CK techniques and exports JSON reports. |
+| [**Crawl Studio**](https://github.com/MattTride/WebCrawler) | Inspect page content, links and media in a desktop application. | Uses Python and Tkinter, with builds for Windows and macOS. |
 
-## Skills in Practice
+## Engineering practice
 
-- **Programming:** Python, basic PHP and JavaScript
-- **Systems:** Linux, Git, Docker, SQLite, MySQL
-- **Security:** host monitoring, log analysis, web security, MITRE ATT&CK, security testing in controlled environments
-- **Engineering:** modular design, automated tests, CI/CD, documentation, cross-platform packaging
+I use automated tests and continuous integration to check detection rules and log parsers. I document how to reproduce the results and package the tools for local use.
 
-## Current Focus
+**Languages** &nbsp; Python, JavaScript, PHP  
+**Systems and data** &nbsp; Linux, Docker, SQLite, MySQL  
+**Development** &nbsp; Git, GitHub Actions, automated testing
 
-- Application security and secure coding
-- Network and cloud security
-- Container hardening and automated deployment
-- Building reproducible security labs and writing clear technical reports
-
-## Links
-
-- 🌐 [Personal website](https://matttride.github.io/)
-- 📂 [All repositories](https://github.com/MattTride?tab=repositories)
-
----
-
-> Security research and testing are performed only on systems I own or am explicitly authorized to assess.
-
+[Personal website](https://matttride.github.io/) &nbsp; / &nbsp; [All repositories](https://github.com/MattTride?tab=repositories)
